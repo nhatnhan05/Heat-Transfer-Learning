@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "workflow_version": "1.0",
+  "updated": "2026-12-08",
+  "lectures": [
+    {
+      "id": 20,
+      "title": "Time-dependent Diffusion",
+      "status_path": "Lectures/Lecture_20_Time_Dependent_Diffusion/status.json",
+      "stage": 2,
+      "state": "roadmap_initialized"
+    }
+  ]
+}
