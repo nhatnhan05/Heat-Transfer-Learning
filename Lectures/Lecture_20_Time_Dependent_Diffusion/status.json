@@ -1,27 +1,35 @@
 {
   "lecture_id": 20,
   "title": "Time-dependent Diffusion",
-  "current_stage": 2,
+  "current_stage": 6,
   "last_updated": "2026-12-08",
   "module_statuses": {
-    "M01": "source_checked",
-    "M02": "not_started",
-    "M03": "not_started",
-    "M04": "not_started",
-    "M05": "not_started",
-    "M06": "not_started"
+    "M01": "verified",
+    "M02": "verified",
+    "M03": "verified",
+    "M04": "verified",
+    "M05": "verified",
+    "M06": "verified"
   },
-  "note": "M01 original notes committed and read back successfully; textbook Arnold example and directly relevant exercises located. Status describes content, not learner mastery.",
+  "note": "Exam fast-track: reused checked teaching note, grouped remaining modules, source/math checks and rendered 9-page local Word export inspected. Module checkpoints and compact recall saved. No independent second reviewer or desktop Word runtime test.",
   "blockers": [
-    "Final cross-module QA pending",
-    "Selected textbook exercises located but not yet solved or integrated",
-    "Public visibility: no personal learning records or instructor files"
+    "20A.3 numerical diffusivity not verified; solution method provided",
+    "Public visibility: no personal records or original instructor files",
+    "Word desktop collapse behavior not interactively tested; native heading/OOXML settings used"
   ],
-  "next_action": "Draft and source-check M02 (slides 6–8; textbook pp. 613–614): surface flux, Stefan flow, constant c and B boundary condition. Commit and verify before moving to M03.",
-  "export_status": "not_started",
+  "next_action": "Review Quick Recall and textbook practice; move to next lecture if requested.",
+  "export_status": "completed_local_docx_not_uploaded",
   "sources": "sources.md",
   "roadmap": "roadmap.md",
   "module_files": {
-    "M01": "modules/01_transport_mechanisms_and_scaling.md"
-  }
+    "M01": "modules/01_transport_mechanisms_and_scaling.md",
+    "M02": "modules/02_03_surface_flux_and_governing_equation.md",
+    "M03": "modules/02_03_surface_flux_and_governing_equation.md",
+    "M04": "modules/04_06_similarity_solution_and_rate.md",
+    "M05": "modules/04_06_similarity_solution_and_rate.md",
+    "M06": "modules/04_06_similarity_solution_and_rate.md"
+  },
+  "export_filename": "Heat_and_Molecular_Transfer_Lecture_20_Master_Note.docx",
+  "recall": "recall.md",
+  "validation": "validation.md"
 }
