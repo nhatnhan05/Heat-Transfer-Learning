@@ -8,7 +8,9 @@
       "title": "Time-dependent Diffusion",
       "status_path": "Lectures/Lecture_20_Time_Dependent_Diffusion/status.json",
       "stage": 2,
-      "state": "roadmap_initialized"
+      "state": "modules_in_progress",
+      "modules_source_checked": 1,
+      "modules_total": 6
     }
   ]
 }
