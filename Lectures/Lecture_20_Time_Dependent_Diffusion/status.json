@@ -1,0 +1,24 @@
+{
+  "lecture_id": 20,
+  "title": "Time-dependent Diffusion",
+  "current_stage": 2,
+  "last_updated": "2026-12-08",
+  "module_statuses": {
+    "M01": "not_started",
+    "M02": "not_started",
+    "M03": "not_started",
+    "M04": "not_started",
+    "M05": "not_started",
+    "M06": "not_started"
+  },
+  "note": "Module statuses describe GitHub material, not prior learning or learner mastery. Roadmap and source inventory initialized; no module content committed yet.",
+  "blockers": [
+    "Reopen exact lecture sources for module verification",
+    "Textbook Chapter 20 and exercise coverage not checked",
+    "Public visibility: no personal learning records or original instructor files"
+  ],
+  "next_action": "Draft M01 from exact source; verify and commit before proceeding to M02. Reuse checked prior notes where available, without claiming independent review.",
+  "export_status": "not_started",
+  "sources": "sources.md",
+  "roadmap": "roadmap.md"
+}
