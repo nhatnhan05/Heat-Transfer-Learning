@@ -55,3 +55,111 @@ Use Word Heading 1/2/3 levels deliberately: main problem and compact roadmap vis
 - Under each high-level target use nested, initially collapsed Word headings: (1) guided subquestions A1, A2, ... ordered by dependencies; (2) further hints/teaching content for individual subquestions; (3) full worked solution and final answers, hidden until needed. Keep hints as neutral as possible at first, increasing specificity only on demand. Avoid leaking answers through heading titles. Separate an optional roadmap and quick recall from the exam-facing problem statement, and keep them collapsed by default when practicing independently.
 - Use explicit Word outline levels so the parent hint group can collapse all nested content while high-level targets remain visible. If a source problem itself specifies a method, preserve it and label that version guided; optionally provide a clearly labeled original unguided version. Check that visible prompts contain enough physical information to be solvable, and that optional hints cover lecture concepts without forcing an artificial solution path.
 - During QA, inspect the default visible problem view for inadvertent method or answer leakage. Distinguish independent attempts from attempts using guided subquestions, teaching hints, or solutions.
+
+## Gold-standard reference example — Lecture 20 (Arnold problem)
+
+This is an original demonstration of the required document structure based on Example 20.1-1, not a template to copy blindly into unrelated lectures. The structure, not the evaporation content, generalizes. Use the latest progressive-disclosure rules over any earlier contradictory instruction.
+
+### 1. Exam mode: the only content visible at first
+
+**Problem 1 — Unsteady evaporation**
+
+Pure liquid A evaporates into a constant-cross-section semi-infinite tube initially filled with pure gas B. The liquid level is maintained at z=0; B cannot enter the liquid. Assume an ideal binary gas, one-dimensional transport, constant temperature T, total pressure P, and binary diffusivity D_AB, with no reaction. The interfacial gas composition x_A0 is maintained constant (0<x_A0<1). Surface area is S.
+
+Given D_AB, S, T, P, x_A0, and the position/time or time interval of interest:
+
+**A.** Determine the gas-phase concentration distribution of A as a function of position and time.
+
+**B.** Determine the instantaneous evaporation rate.
+
+**C.** Determine the amount of A evaporated between times t1 and t2.
+
+**D.** Analyze how increasing diffusivity and elapsed time affect the above results, holding other parameters fixed.
+
+Each target has a neutral, collapsed "Guided questions" heading and a separate collapsed "Worked solution" heading. Do NOT reveal the PDE, Stefan flow, similarity coordinate, error function, formula map, or intermediate results in this initial view. Physical assumptions actually given by the problem are not hints and must remain visible. A–D are desired outputs, not prescribed methods.
+
+### 2. When the learner opens A — Guided questions
+
+A1. What transport processes must be included in the gas phase? Explain the motion of both species.
+A2. How can the mixture velocity be determined from the information at the interface?
+A3. What mathematical model and conditions describe the concentration distribution?
+A4. How can the mathematical model be reduced to a more tractable problem?
+A5. Determine the concentration distribution and the parameters needed to evaluate it.
+
+Under each question, a neutral "Hint A1", "Hint A2", etc. heading is collapsed by default. Do not call the heading "Hint A4 — similarity transformation": that gives the method away. Asking A1–A5 is already guided practice, not independent problem solving.
+
+Example of the detailed content hidden inside Hint A2:
+- Start from total molar conservation and the boundary condition for B. If further support is needed, expand the teaching explanation.
+- Teaching: constant total molar concentration c=P/(RT) means no net total accumulation, not zero velocity. In 1D, no reaction gives partial_z(cv*)=0. At the fixed interface N_B=0; therefore N_A,0=cv*. Combine this with Fick's law and convective flux to express velocity in terms of the unknown gradient.
+- Result: v*=-D_AB/(1-x_A0)(partial_z x_A)_0. The unknown gradient motivates A3.
+- Source: lecture slides 6–8 and textbook pp. 613–614.
+Do not expose that result until the teaching or solution section is opened.
+
+B guided questions: identify which interfacial quantity measures the rate; relate that quantity to the requested vapor volume per time. C guided questions: distinguish instantaneous and accumulated amounts; determine the quantity over the specified interval. D guided questions: hold other variables fixed; derive ratios and explain physical trends. Add a neutral checkpoint on reference frames or scaling if the problem's subparts do not cover those lecture prerequisites.
+
+### 3. Worked solutions (hidden by default)
+
+The complete teaching and derivation for A must be present, even though the compact excerpt below only illustrates the required answer logic. Do not replace a full solution with this short summary.
+
+- A: conservation + flux -> PDE and IC/BC -> similarity transformation -> ODE -> integration and parameter closure. Let D=D_AB, Z=z/sqrt(4Dt), X=x_A/x_A0. The ODE is X''+2(Z-phi)X'=0 with X(0)=1 and X(infinity)=0. Final result: x_A=x_A0 erfc(Z-phi)/(1+erf(phi)); concentration C_A=c x_A if requested. Determine phi from phi=x_A0/(1-x_A0) exp(-phi²)/[sqrt(pi)(1+erf(phi))]. Check both BCs, units and parameter closure. The result is evaluable from the givens.
+- B: v*=phi sqrt(D/t); N_A,0=cv* in mol/(m² s). Final vapor-equivalent volumetric rate = S phi sqrt(D/t) in m³/s, at system T,P. Molar rate = c times volumetric rate; distinguish these outputs.
+- C: final vapor-equivalent volume over [t1,t2] = 2S phi sqrt(D)(sqrt(t2)-sqrt(t1)). Multiply by c for moles. For mass, multiply moles by molecular weight, if provided or independently justified. Not liquid volume.
+- D: at fixed x_A0, rate scales as D^(1/2)t^(-1/2); cumulative volume from time zero scales as D^(1/2)t^(1/2). At fixed D, quadrupling time doubles cumulative volume but halves instantaneous rate. At fixed t, quadrupling D doubles both. Explain the expanding diffusion layer and declining surface gradient. For an arbitrary fixed interval, use the difference of square roots, not simply sqrt(interval length).
+
+Mark source-derived versus supplemental material. For this lecture, parameter closure and cumulative volume appear in the textbook; cumulative volume goes beyond the final lecture slide. Preserve the actual lecture's coverage and note source discrepancies. Put numeric examples, if needed, under the worked solution or use a separate original practice variant.
+
+### 4. Actual Word heading tree (normative example)
+
+Use native Word styles with outline levels. Title and problem givens are normal/non-collapsible body content. Use this hierarchy (H1/H2 visible and expanded initially, H3/H4 collapsed initially):
+
+    H1  Problem 1 — Unsteady evaporation
+        [Normal] Physical setup, assumptions and givens
+        H2  A. Determine the concentration distribution
+            H3  Guided questions
+                [Normal] A1. What transport processes must be included?
+                H4  Hint A1
+                    [Normal] Teaching explanation, equations, derivation as appropriate
+                [Normal] A2. How can the mixture velocity be determined?
+                H4  Hint A2
+                    [Normal] Teaching explanation
+                [Normal] A3–A5 and corresponding nested hints
+            H3  Worked solution
+                [Normal] Complete derivation, checks, final answer A
+        H2  B. Determine the instantaneous evaporation rate
+            H3  Guided questions
+                [Normal] B1, B2, ...
+                H4  Hint B1
+                    [Normal] Teaching content
+            H3  Worked solution
+                [Normal] Complete solution and final answer B
+        H2  C. Determine the amount evaporated in the interval
+            H3  Guided questions
+            H3  Worked solution
+        H2  D. Analyze changes to the results
+            H3  Guided questions
+            H3  Worked solution
+    H1  Problem 2 — [only if distinct lecture objectives require it]
+    H1  Quick recall [initially collapsed; no answers visible in exam mode]
+    H1  Coverage and source notes [initially collapsed; roadmap optional]
+
+**Important implementation correction:** In Word, a heading collapses everything through the next heading of the same or higher level. Consequently, plain A2 text placed after an H4 Hint A1 may be hidden with Hint A1. For a real export, use H4 for each guided question itself (A1, A2, ...), expanded when the H3 group is opened, and H5 for each individual neutral "Hint A1" heading, collapsed by default. Put the guided question text in H4 or its opening paragraph BEFORE H5. The actual robust hierarchy is H1 Problem > H2 target > H3 Guided questions > H4 A1 > H5 Hint A1; H3 Worked solution is a sibling of Guided questions. H4 question headings must not reveal specific methods at the initial guidance level. End each hint with the next H4 or H3/H2/H1. Use actual heading outline levels and collapsed OOXML properties; validate default visible view and nesting in desktop Word when available. A PDF rendering alone cannot verify collapse behavior; disclose that limitation.
+
+### 5. Counterexamples and coverage test
+
+BAD visible target: "A. Use Fick's law and a similarity transformation to solve the PDE." It reveals method selection.
+GOOD visible target: "A. Determine the concentration distribution of A throughout the gas."
+BAD visible heading: "Hint A2 — apply total molar conservation."
+GOOD visible heading: "Hint A2."
+BAD solution: stop at a PDE without solving the requested distribution; leave phi unspecified despite given x_A0.
+GOOD solution: provide concentration profile, parameter closure, units and physical checks.
+BAD coverage: invent three redundant evaporation problems with different numbers to satisfy an arbitrary problem count.
+GOOD coverage: use one multipart evaporation problem plus short scaling/reference-frame checkpoints; add a separate problem if a different governing model or learning objective genuinely requires it.
+
+Example coverage map:
+- slides 2–5: reference frames and characteristic transport scales -> A1/D and prerequisite conceptual checkpoint.
+- slides 6–8: physical system, continuity, interfacial flux, governing PDE -> A1–A3/B.
+- slides 9–13: similarity, ODE, integration, error function -> A4–A5.
+- slides 14–15: parameter interpretation and evaporation rate -> B; C is textbook-supported extension.
+- textbook 20A.1/20A.3 -> independent numerical transfer practice; do not claim numerical solutions unless inputs verified.
+
+For every new lecture, rebuild this mapping from the actual sources. Do not assume the same number of targets, same techniques, or same depth. The aim is the minimum sufficient set of complete engineering problems, with hints hidden until requested.
