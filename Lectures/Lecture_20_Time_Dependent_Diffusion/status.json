@@ -4,21 +4,24 @@
   "current_stage": 2,
   "last_updated": "2026-12-08",
   "module_statuses": {
-    "M01": "not_started",
+    "M01": "source_checked",
     "M02": "not_started",
     "M03": "not_started",
     "M04": "not_started",
     "M05": "not_started",
     "M06": "not_started"
   },
-  "note": "Module statuses describe GitHub material, not prior learning or learner mastery. Roadmap and source inventory initialized; no module content committed yet.",
+  "note": "M01 original notes committed and read back successfully; textbook Arnold example and directly relevant exercises located. Status describes content, not learner mastery.",
   "blockers": [
-    "Reopen exact lecture sources for module verification",
-    "Textbook Chapter 20 and exercise coverage not checked",
-    "Public visibility: no personal learning records or original instructor files"
+    "Final cross-module QA pending",
+    "Selected textbook exercises located but not yet solved or integrated",
+    "Public visibility: no personal learning records or instructor files"
   ],
-  "next_action": "Draft M01 from exact source; verify and commit before proceeding to M02. Reuse checked prior notes where available, without claiming independent review.",
+  "next_action": "Draft and source-check M02 (slides 6–8; textbook pp. 613–614): surface flux, Stefan flow, constant c and B boundary condition. Commit and verify before moving to M03.",
   "export_status": "not_started",
   "sources": "sources.md",
-  "roadmap": "roadmap.md"
+  "roadmap": "roadmap.md",
+  "module_files": {
+    "M01": "modules/01_transport_mechanisms_and_scaling.md"
+  }
 }
