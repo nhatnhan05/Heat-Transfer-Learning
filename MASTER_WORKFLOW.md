@@ -37,3 +37,10 @@ Stages may span turns. In interactive teaching, ask one neutral question at a ti
 
 ## Export design
 Use Word Heading 1/2/3 levels deliberately: main problem and compact roadmap visible, module detail and answer key collapsible (Word desktop). Use normal paragraphs for always-visible content; test heading scope. One file per lecture, clear course/lecture/title filename. Avoid repeating all derivations in recall; recall is compact knowledge, not just questions. Quiz is separate within the document. No fixed page cap; minimize duplication. Do not claim Word web supports collapsing.
+
+## Central-problem coverage gate (exam fast-track)
+- Do not impose one central problem per lecture or a fixed problem count. Identify the minimum sufficient set of central problems after inspecting the entire source, including independent physical mechanisms, geometries, boundary/initial conditions, and intended engineering outputs.
+- Map each substantive lecture concept and source page to at least one central problem, a distinct variant, or an explicit conceptual checkpoint. Split problems when their governing models or solution strategies differ materially; combine variants when the same model and method suffice. Prioritize actual lecture/textbook examples, and label original problems as supplemental.
+- For every central problem, state physical system, Given, Find, assumptions, solution roadmap, intermediate results and explicit final answers (with units and parameter closure where applicable). Distinguish intermediate tools from final engineering outputs. Keep each problem statement visible and detailed teaching/derivation collapsible in Word.
+- At QA, audit the concept-to-problem coverage map. If any important content is unassigned, add a problem, variant or checkpoint before export. Prefer the smallest sufficient set, without omitting distinct learning objectives or multiplying redundant exercises. State any remaining gaps.
+- Exam fast-track: batch related modules and checks in one active turn when feasible, reuse verified content, minimize administrative checkpoints, and prioritize usable study notes without skipping source/math checks.
