@@ -1,8 +1,8 @@
 # Source inventory — Lecture 20
 
-- Course: Heat and Molecular Transfer.
-- Lecture 20, Time-dependent Diffusion: 15 slides, previously discussed in the tutoring session. Pages 2–4 review, 5–6 diffusion scaling and physical problem, 7–8 model, 9–14 similarity and solution, 15 evaporation rate.
-- Original lecture attachment is not stored in this repository. Retrieve it from the authorized course/chat source to verify each module.
-- Textbook Chapter 20: not yet inspected for this workflow. Exercise coverage unknown. Do not claim textbook alignment.
-- Earlier Teaching Note and Active Recall Quiz Word exports exist in the chat; not uploaded here or validated against this new modular workflow.
-- Cumulative evaporated volume, parameter closure and any original transfer problems must be identified as supplemental when not explicitly on slides.
+- Lecture 20, Time-dependent Diffusion: 15 slides. Pages 2–4 review, 5–6 diffusion scaling and physical problem, 7–8 model, 9–14 similarity and solution, 15 evaporation rate. Slides 2–6 reopened and checked in the current workflow.
+- Textbook chapter 20.pdf: Chapter 20, Concentration Distributions with More Than One Independent Variable, 45 PDF pages (printed pp. 612–656). Table 20.0-1 and Example 20.1-1 (Arnold problem), printed pp. 613–616 (PDF pp. 2–5), inspected, including interfacial equilibrium, parameter closure, correction to Fick's second law, and cumulative volume. Cumulative volume and parameter closure are supplemental relative to the lecture slides, but explicitly covered in the textbook.
+- Direct practice: 20A.1, infer diffusivity from evaporation data; 20A.3, calculate n-octane evaporation at two pressures (printed p. 648). 20B.1, extension to transfer of both species; 20B.2, nonisothermal extension (pp. 649–650). Extensions exceed the narrow lecture model and are optional unless taught. Use original source for full problem statements.
+- Coverage gap: these direct problems primarily test the final model; add short original questions on reference frames, scaling, total molar balance, surface flux versus bulk flux, chain rule and error-function steps.
+- Chapter problem scan: PDF pp. 37–45 inspected for topic relevance; no claim that every problem has been solved. Reopen exact pages for selected exercises.
+- Original PDFs and earlier Word exports are not stored in this public repository. Retrieve from authorized source. No personal learning assessment stored.
