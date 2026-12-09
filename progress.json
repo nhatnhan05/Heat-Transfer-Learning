@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "workflow_version": "1.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "lectures": [
     {
       "id": 20,
@@ -10,6 +10,15 @@
       "stage": 6,
       "state": "master_note_exported_locally",
       "modules_source_checked": 6,
+      "modules_total": 6
+    },
+    {
+      "id": 18,
+      "title": "Equations of Change for Multicomponent Systems",
+      "status_path": "Lectures/Lecture_18_Equations_of_Change/status.json",
+      "stage": 6,
+      "state": "master_note_exported_locally_checkpoint_only",
+      "modules_source_checked": 5,
       "modules_total": 6
     }
   ]
