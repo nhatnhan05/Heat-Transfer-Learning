@@ -1,0 +1,63 @@
+{
+  "lecture_id": 18,
+  "title": "Equations of Change for Multicomponent Systems",
+  "current_stage": 6,
+  "state": "master_note_exported_locally",
+  "last_updated": "2026-12-09",
+  "sources": [
+    "Lecture 18 slides 1–15",
+    "Transport Phenomena Chapter 19, pp. 582–611; selected relevant sections and exercises"
+  ],
+  "modules": [
+    {
+      "id": "01",
+      "topic": "Flux, reference frames, mass/molar conservation, fraction equations, binary Fick closure",
+      "content_status": "source_checked",
+      "location": "local master note, Problem 1"
+    },
+    {
+      "id": "02",
+      "topic": "Convection–diffusion–reaction",
+      "content_status": "source_checked",
+      "location": "local master note, Problem 2"
+    },
+    {
+      "id": "03",
+      "topic": "Variable diffusivity",
+      "content_status": "source_checked",
+      "location": "local master note, Problem 3"
+    },
+    {
+      "id": "04",
+      "topic": "Stagnant-gas evaporation",
+      "content_status": "drafted",
+      "location": "local master note, Problem 4; reconstructed from 19B.1"
+    },
+    {
+      "id": "05",
+      "topic": "Electrode diffusion-controlled behavior",
+      "content_status": "source_checked",
+      "location": "local master note, Problem 5"
+    },
+    {
+      "id": "06",
+      "topic": "Quick Recall, additional practice and heat–momentum–mass analogy",
+      "content_status": "source_checked",
+      "location": "local master note"
+    }
+  ],
+  "export_status": {
+    "filename": "Heat_and_Molecular_Transfer_Lecture_18_Master_Note.docx",
+    "location": "local chat artifact, not committed",
+    "pages_expanded": 15,
+    "omml_equations": 236,
+    "collapsed_headings": 53,
+    "layout_review": "rendered and reviewed; desktop Word collapse behavior not tested"
+  },
+  "blockers": [
+    "Chapter 18 unavailable for exact comparison with referenced equations 18.2-11 and 18.4-4",
+    "Canonical full Markdown modules not synced to GitHub; this checkpoint records roadmap and status only",
+    "Desktop Word collapse interaction not tested"
+  ],
+  "next_action": "Reuse local master note; verify collapse in desktop Word and sync original generic Markdown modules if needed; consult Chapter 18 for exact 19B.1/19B.2 source comparison."
+}
