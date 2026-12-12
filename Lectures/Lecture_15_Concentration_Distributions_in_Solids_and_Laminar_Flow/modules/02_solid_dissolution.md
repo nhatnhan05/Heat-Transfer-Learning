@@ -1,0 +1,3 @@
+# Solid dissolution — source-checked summary
+y=0 at soluble wall, x+y=δ. Near wall v_z≈ay, a=ρgδ/μ. With same dilute transport approximations, ay C_z=D C_yy. Inlet zero, source C0, remote zero in thin-penetration model. Balance gives ℓ~(Dz/a)^(1/3), not square root; η=y(a/(9Dz))^(1/3). Normalized f satisfies f''+3η²f'=0, f(0)=1, f(∞)=0. f=integral_η^∞ exp(-s³)ds / Γ(4/3), Γ(4/3)≈0.8930. Local wall flux DC0(a/(9Dz))^(1/3)/Γ(4/3). Integrated rate=(3/2)W D C0(a/(9D))^(1/3)L^(2/3), matching textbook Eq. 18.6-10. Check sign and units. Core slides 10–17; textbook §18.6.
+Supplemental generalization: near-source v~br^m yields ℓ~(Dz/b)^(1/(m+2)); normalization constants require solving the PDE, not dimensional analysis.

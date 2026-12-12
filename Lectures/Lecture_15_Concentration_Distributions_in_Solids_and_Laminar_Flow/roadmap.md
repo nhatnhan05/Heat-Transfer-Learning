@@ -1,0 +1,2 @@
+# Lecture 15 — Falling-film mass transfer
+Two distinct central systems: (1) gas absorption from the free surface, (2) solid dissolution from the no-slip wall. For each, determine the model, concentration field, local flux and total molar rate. Compare parameter sensitivity. Core slide mapping: 2–10 -> module 01; 10–17 -> module 02. Full expanded Master Note exported locally. This public checkpoint contains generic summaries only.

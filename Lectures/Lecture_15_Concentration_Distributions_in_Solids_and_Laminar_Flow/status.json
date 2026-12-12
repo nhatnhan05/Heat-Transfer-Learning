@@ -1,0 +1,27 @@
+{
+  "lecture_id": 15,
+  "title": "Concentration Distributions in Solids and Laminar Flow",
+  "current_stage": 6,
+  "modules": [
+    {
+      "id": "01",
+      "content_status": "source_checked"
+    },
+    {
+      "id": "02",
+      "content_status": "source_checked"
+    }
+  ],
+  "sources": [
+    "Lecture 15 slides 1–17",
+    "Chapter 18 §§18.5–18.6, pp. 558–563",
+    "Chapter 18 related example and exercise pages 569–581"
+  ],
+  "export_status": "master_note_exported_locally_checkpoint_only",
+  "last_updated": "2026-12-12",
+  "blockers": [
+    "Full local DOCX and personalized review not stored in public repository; desktop Word collapse behavior not tested."
+  ],
+  "next_action": "Use local Master Note for independent recall and exercises; prioritize model selection, similarity derivation, and local-to-total rate integration.",
+  "scope": "Generic module summaries, coverage and checkpoint; private learner details excluded."
+}

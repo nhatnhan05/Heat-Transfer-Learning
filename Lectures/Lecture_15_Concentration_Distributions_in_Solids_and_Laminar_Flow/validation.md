@@ -1,0 +1,2 @@
+# Validation
+All 17 slides inspected and mapped to 2 modules; source equations, BCs, signs, units and rate integrals checked. Worked source example and selected exercises addressed in local note. Local DOCX created with 12 rendered pages and 70 native equation elements, heading levels 1–5 and collapsed properties. Rendering checked; desktop Word interactive collapse untested. Public checkpoint is only a generic summary, not the full local teaching artifact or evidence of mastery.

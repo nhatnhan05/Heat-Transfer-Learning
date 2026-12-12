@@ -31,6 +31,17 @@
       "state": "master_note_exported_locally_checkpoint_only",
       "modules_source_checked": 3,
       "modules_total": 3
+    },
+    {
+      "id": 15,
+      "title": "Concentration Distributions in Solids and Laminar Flow",
+      "status_path": "Lectures/Lecture_15_Concentration_Distributions_in_Solids_and_Laminar_Flow/status.json",
+      "stage": 6,
+      "state": "master_note_exported_locally_checkpoint_only",
+      "modules_source_checked": 2,
+      "modules_total": 2,
+      "examples_audited": 1,
+      "examples_solved": 1
     }
   ]
 }
