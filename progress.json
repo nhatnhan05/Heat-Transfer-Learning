@@ -22,6 +22,15 @@
       "modules_total": 8,
       "examples_audited": 9,
       "examples_solved": 3
+    },
+    {
+      "id": 16,
+      "title": "Mass Transport in Electrochemical Systems",
+      "status_path": "Lectures/Lecture_16_Mass_Transport_in_Electrochemical_Systems/status.json",
+      "stage": 2,
+      "state": "partial_checkpoint",
+      "modules_source_checked": 3,
+      "modules_total": 3
     }
   ]
 }
