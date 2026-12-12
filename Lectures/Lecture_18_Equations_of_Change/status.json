@@ -3,7 +3,7 @@
   "title": "Equations of Change for Multicomponent Systems",
   "current_stage": 6,
   "state": "master_note_exported_locally",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "sources": [
     "Lecture 18 slides 1–15",
     "Transport Phenomena Chapter 19, pp. 582–611; selected relevant sections and exercises"
@@ -44,20 +44,39 @@
       "topic": "Quick Recall, additional practice and heat–momentum–mass analogy",
       "content_status": "source_checked",
       "location": "local master note"
+    },
+    {
+      "id": "07",
+      "topic": "Simultaneous heat and mass transport",
+      "content_status": "source_checked",
+      "location": "local revised master note, Problem 6"
+    },
+    {
+      "id": "08",
+      "topic": "Tubular reactor entrance-region concentration profile",
+      "content_status": "source_checked",
+      "location": "local revised master note, Problem 7"
     }
   ],
   "export_status": {
-    "filename": "Heat_and_Molecular_Transfer_Lecture_18_Master_Note.docx",
+    "filename": "Heat_and_Molecular_Transfer_Lecture_18_Equations_of_Change_for_Multicomponent_Systems_Master_Note.docx",
     "location": "local chat artifact, not committed",
-    "pages_expanded": 15,
-    "omml_equations": 236,
-    "collapsed_headings": 53,
-    "layout_review": "rendered and reviewed; desktop Word collapse behavior not tested"
+    "pages_expanded": 22,
+    "omml_equations": 342,
+    "collapsed_headings": 74,
+    "layout_review": "rendered and visually reviewed; desktop Word collapse behavior not tested"
   },
   "blockers": [
     "Chapter 18 unavailable for exact comparison with referenced equations 18.2-11 and 18.4-4",
-    "Canonical full Markdown modules not synced to GitHub; this checkpoint records roadmap and status only",
+    "Canonical full Markdown modules not synced; public repo contains checkpoint and audit metadata only",
+    "Six out-of-core Chapter 19 examples deferred; 19A.1 numerical property inputs not independently verified",
     "Desktop Word collapse interaction not tested"
   ],
-  "next_action": "Reuse local master note; verify collapse in desktop Word and sync original generic Markdown modules if needed; consult Chapter 18 for exact 19B.1/19B.2 source comparison."
+  "next_action": "Use v1.1 local Master Note for exam review, including Examples 19.1-1, 19.4-1 and 19.4-2; consult Chapter 18 for exact 19B.1/19B.2 comparison. Review remaining examples if relevant to later lectures.",
+  "example_audit": {
+    "path": "Lectures/Lecture_18_Equations_of_Change/example_audit.md",
+    "inventoried": 9,
+    "fully_solved_in_local_export": 3,
+    "deferred": 6
+  }
 }
