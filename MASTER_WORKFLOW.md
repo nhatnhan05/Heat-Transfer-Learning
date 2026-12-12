@@ -1,4 +1,4 @@
-# Master workflow v1.0 — Problem-driven modular learning
+# Master workflow v1.1 — Problem-driven modular learning
 
 ## Operating principles
 - Use Vietnamese explanations with English engineering terminology. Start with a concrete central problem and keep Given, Find, known results, missing quantity and next step visible. If no honest single problem fits, use several connected subproblems. Label supplemental examples.
@@ -163,3 +163,34 @@ Example coverage map:
 - textbook 20A.1/20A.3 -> independent numerical transfer practice; do not claim numerical solutions unless inputs verified.
 
 For every new lecture, rebuild this mapping from the actual sources. Do not assume the same number of targets, same techniques, or same depth. The aim is the minimum sufficient set of complete engineering problems, with hints hidden until requested.
+
+## v1.1 — Exam-focused tutoring and persistent workflow (2026-12-12)
+
+This update takes precedence over earlier conflicting wording; keep the Gold-standard Example and existing module content. It records general tutoring conventions, not individual learner assessments.
+
+### Startup and scope
+- Read README.md, MASTER_WORKFLOW.md, progress.json and the relevant lecture status/roadmap before starting or resuming. Reuse checked content and resume next_action. If access or source files are missing, disclose this and continue only with supported work.
+- Inspect all lecture slides and relevant textbook sections. Inventory section and equation numbers, worked examples AND exercises, pages, missing sources, and topics with insufficient practice. Classify each item as Core, Textbook practice or Supplementary. Keep supplementary content proportionate to the exam objective.
+- Maintain a separate worked-example coverage audit (in textbook_practice.md or a linked example_audit.md), including ID, page, relationship to lecture, status, and reason for any deferral. Do not equate exercise coverage with example coverage. A directly relevant unaddressed example is a remaining gap, not a completed gate. Do not claim exam likelihood without evidence.
+
+### Teaching and interaction
+- Use Vietnamese explanations and English technical terminology and problem statements. Choose the smallest sufficient set of physically distinct central problems; specify geometry, coordinates, givens, desired outputs and necessary or to-be-determined assumptions.
+- Before each significant formula or transformation, explain the physical situation, current unknown, why it matters, available information, why the selected governing principle is useful, and what the step accomplishes. Explicitly teach the starting reflex and recognition of a solution method, not just algebra.
+- Derive from a stated starting equation; track terms, signs, coefficients, units, IC/BCs and limiting cases. Explain the conditions for zero/constant assumptions. Teach reusable mathematical recognition (reverse product rule, chain rule, separation, similarity or flux conservation) only as relevant. Draw a schematic when it clarifies geometry or mechanisms.
+- Ask 1–2 neutral questions after a coherent group of concepts; do not reveal formula or solution method in the independent prompt. Give hints only on request or demonstrated difficulty. After a misconception, briefly correct the underlying issue, then ask a modified check and a new advancing question. Do not repeat excessively when independent evidence supports moving on. Respect requests to defer a topic; record pending review without claiming mastery.
+- Distinguish covered, understood with support, independently recalled/solved and pending review; retain earlier detailed state conventions and evidence requirements. Prefer short, meaningful mnemonic systems, dimensional checks and physical relationships over many disconnected mnemonics.
+
+### Textbook practice
+- Scan worked examples and exercises before choosing practice. Prioritize direct lecture relevance, distinct solution methods, documented exam relevance and conceptual gaps. Record source identifiers and page references.
+- When a specific textbook problem is requested, provide a self-contained English problem statement with physical setup, geometry, givens, all relevant subquestions, referenced equations and conditions, using original wording where permitted or a faithful paraphrase otherwise. State missing referenced material instead of inventing it. Label any added questions. In interactive problem-only mode, do not include hints or solutions unless requested. In Master Notes, keep solutions separate and collapsed.
+- Do not publish textbook problem text or instructor materials in the public repository; public notes may use original practice problems and concise source references.
+
+### Master Note export (on request)
+- One DOCX per lecture, named Heat_and_Molecular_Transfer_Lecture_XX_[Lecture_Title]_Master_Note.docx (use filesystem-safe title). Include Lecture Overview, Main Problems, Quick Recall (compact knowledge plus separate recall questions), My Misconceptions (only evidenced and stored privately), Textbook Practice, Pending Review, and Source Coverage.
+- Preserve the robust hierarchy: H1 Problem; H2 main target A/B/C; H3 Guided Questions (collapsed); H4 guided question; H5 neutral Hint (collapsed); sibling H3 Worked Solution & Knowledge (collapsed). Main problem and targets remain visible. Keep formula/answer-bearing overview, recall, solutions and review sections collapsed by default when they would reveal the answer. Use editable Word equations where feasible. Check heading scopes, actual document creation, readability, notation and rendering; report if desktop Word collapse interaction could not be tested.
+- Export from checked canonical modules when available. If a locally completed export is not fully synced, report that gap rather than treating metadata as full content.
+
+### Checkpoints and privacy
+- Per lecture retain roadmap.md, sources.md, status.json, modules/, recall.md, textbook_practice.md, validation.md, and existing compatible files. Use misconceptions.md and individual question outcomes ONLY in a verified private storage location; for public repos, retain generic concept pitfalls and content-progress metadata only. Keep personalized misconceptions and pending learner review in the local/private Master Note or chat.
+- Batch updates by completed module and verify commits by reading back. Preserve existing content and schema compatibility; update progress.json and status.json for meaningful changes. Separate content coverage, export status and learner mastery.
+- Exam fast-track: prioritize coverage across lectures before deep redundant practice, reuse checked modules, proceed without needless confirmations, and avoid unnecessary supplementary work. If only a subset can be completed in the active session, persist remaining tasks and disclose blockers.
