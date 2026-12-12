@@ -1,30 +1,30 @@
 {
   "lecture_id": 16,
   "title": "Mass Transport in Electrochemical Systems",
-  "current_stage": 2,
+  "current_stage": 6,
   "modules": [
     {
       "id": "01",
-      "content_status": "source_checked"
+      "content_status": "verified"
     },
     {
       "id": "02",
-      "content_status": "source_checked"
+      "content_status": "verified"
     },
     {
       "id": "03",
-      "content_status": "source_checked"
+      "content_status": "verified"
     }
   ],
   "blockers": [
-    "Full textbook example and exercise audit not completed; final math/coverage QA and DOCX export pending."
+    "Full textbook worked-example audit outside selected relevant sections incomplete; desktop Word collapse interaction not tested."
   ],
-  "next_action": "Use original integrated electrode-diffusion problem for model selection, PDE, IC/BC, profile, flux and current; then finish textbook audit and QA.",
+  "next_action": "Independent recall and practice using local Master Note; optional extended textbook audit.",
   "sources": [
     "Lecture 16 slides 1–14",
     "Textbook Chapters 20 and 24"
   ],
   "last_updated": "2026-12-12",
-  "export_status": "not_exported",
+  "export_status": "master_note_exported_locally",
   "scope": "Public generic content checkpoint; no individual assessment."
 }
