@@ -27,8 +27,8 @@
       "id": 16,
       "title": "Mass Transport in Electrochemical Systems",
       "status_path": "Lectures/Lecture_16_Mass_Transport_in_Electrochemical_Systems/status.json",
-      "stage": 2,
-      "state": "partial_checkpoint",
+      "stage": 6,
+      "state": "master_note_exported_locally_checkpoint_only",
       "modules_source_checked": 3,
       "modules_total": 3
     }
