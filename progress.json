@@ -18,8 +18,10 @@
       "status_path": "Lectures/Lecture_18_Equations_of_Change/status.json",
       "stage": 6,
       "state": "master_note_exported_locally_checkpoint_only",
-      "modules_source_checked": 5,
-      "modules_total": 6
+      "modules_source_checked": 7,
+      "modules_total": 8,
+      "examples_audited": 9,
+      "examples_solved": 3
     }
   ]
 }
